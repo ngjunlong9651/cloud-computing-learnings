@@ -1,0 +1,17 @@
+<section id="roles">
+<div class="head">
+<p class="eyebrow">03 · Identity (IAM)</p>
+<h2>Use roles, not access keys: temporary passes can’t leak for long</h2>
+</div>
+<div class="cols two">
+<div class="card" style="--i:0"><h3>The bad way: keys in code</h3><p class="txt">A long-lived key pasted into a config file or GitHub. If it leaks, an attacker keeps using it until someone notices.</p></div>
+<div class="card blue" style="--i:1"><h3>The good way: roles</h3><p class="txt">Attach a role to the server, function or container. AWS gives it short-lived credentials that renew by themselves.</p></div>
+</div>
+<div class="cols">
+<div class="card" style="--i:2"><h3>For apps</h3><p class="txt">Lambda, EC2 and ECS each get a role.</p></div>
+<div class="card" style="--i:3"><h3>For people</h3><p class="txt">Single sign-on with the company login.</p></div>
+<div class="card" style="--i:4"><h3>Across accounts</h3><p class="txt">A role the other account trusts.</p></div>
+</div>
+<p class="callout">Say it: “The Lambda has a role that reads one bucket; there are no keys in the code.”</p>
+<aside>The service that hands out temporary credentials is STS (Security Token Service). For people, IAM Identity Center gives single sign-on, then they switch into roles. Cross-account roles matter for FDEs: you often work in the customer’s account through a role they grant, with a time limit and an audit trail.</aside>
+</section>

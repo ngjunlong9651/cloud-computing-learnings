@@ -1,0 +1,19 @@
+<section id="bankarch">
+<div class="head">
+<p class="eyebrow">09 · Putting it together</p>
+<h2>A private GenAI document assistant for a bank, end to end</h2>
+</div>
+<div class="flow">
+<div class="box" style="--i:0"><p class="t">Staff (SSO)</p></div><p class="arrow">→</p>
+<div class="box" style="--i:1"><p class="t">ALB + WAF</p><p class="s">public subnet</p></div><p class="arrow">→</p>
+<div class="box hot" style="--i:2"><p class="t">App on Fargate</p><p class="s">private subnet</p></div><p class="arrow">→</p>
+<div class="box" style="--i:3"><p class="t">VPC endpoints</p><p class="s">no internet</p></div><p class="arrow">→</p>
+<div class="box" style="--i:4"><p class="t">Bedrock + S3</p><p class="s">+ OpenSearch, KMS</p></div>
+</div>
+<div class="cols">
+<div class="card" style="--i:5"><h3>Ingestion</h3><p class="txt">Documents land in S3 → event → SQS → Lambda chunks and embeds them → OpenSearch vector index.</p></div>
+<div class="card" style="--i:6"><h3>Security</h3><p class="txt">Private subnets, endpoints, least-privilege roles, bank-owned KMS key, per-document access filters, Guardrails.</p></div>
+<div class="card blue" style="--i:7"><h3>Run and prove it</h3><p class="txt">CloudWatch alarms, CloudTrail to a locked bucket, Multi-AZ, an evaluation set run before each release.</p></div>
+</div>
+<aside>This combines every section: networking (private subnets, endpoints), identity (task role, SSO), compute (Fargate, Lambda), data (S3, OpenSearch), messaging (SQS), security (KMS, Guardrails), monitoring (CloudWatch, CloudTrail) and reliability (Multi-AZ). It is also Wednesday’s system design practice.</aside>
+</section>

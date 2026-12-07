@@ -1,0 +1,14 @@
+<section id="messaging" class="dark">
+<div class="head">
+<p class="eyebrow">06 · Connecting services · messaging</p>
+<h2>Four ways for services to talk without waiting on each other</h2>
+</div>
+<div class="cols four">
+<div class="card" style="--i:0"><h3>SQS · queue</h3><p class="txt">Jobs wait in line; one worker takes each job.</p><p class="txt">Like the bubble tea ticket rail.</p></div>
+<div class="card" style="--i:1"><h3>SNS · broadcast</h3><p class="txt">One message pushed to many subscribers at once.</p><p class="txt">Like a school PA announcement.</p></div>
+<div class="card" style="--i:2"><h3>EventBridge · router</h3><p class="txt">Events matched by rules and sent to the right target; also schedules.</p><p class="txt">Like the office sorting mail to the right teacher.</p></div>
+<div class="card" style="--i:3"><h3>Step Functions · workflow</h3><p class="txt">Runs steps in order with retries, branches and human approval.</p><p class="txt">Like a recipe checklist.</p></div>
+</div>
+<p class="callout">Say it: “Uploads go onto SQS so a spike can’t overwhelm the workers, failed jobs go to a dead-letter queue, and Step Functions runs the multi-step approval flow.”</p>
+<aside>A dead-letter queue (DLQ) holds messages that failed several times, so they can be inspected instead of retried forever. SQS standard queues deliver at least once, so make workers safe to run twice (idempotent). FIFO queues keep order.</aside>
+</section>

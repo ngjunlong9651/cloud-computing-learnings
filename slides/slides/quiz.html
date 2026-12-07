@@ -1,0 +1,11 @@
+<section id="quiz">
+<div class="head">
+<p class="eyebrow">09 · Quick test</p>
+<h2>Answer each in one sentence, then check the speaker notes</h2>
+</div>
+<div class="cols two">
+<div class="card" style="--i:0"><h3>Pick the service</h3><p class="txt">1. Run code for 2 seconds whenever a file is uploaded.</p><p class="txt">2. Store 10 million scanned PDFs cheaply.</p><p class="txt">3. Look up a user’s session by ID in milliseconds.</p><p class="txt">4. Find out who deleted a database table last night.</p></div>
+<div class="card blue" style="--i:1"><h3>Explain the choice</h3><p class="txt">5. Why put the database in a private subnet?</p><p class="txt">6. Why use a role instead of an access key?</p><p class="txt">7. A bank says no data may cross the internet. How?</p><p class="txt">8. When is Spot a bad idea?</p></div>
+</div>
+<aside>Answers. 1: Lambda, triggered by the S3 upload event. 2: S3, with lifecycle rules to move old files to Glacier. 3: DynamoDB or ElastiCache. 4: CloudTrail. 5: so nothing on the internet can reach it directly; only the app’s security group can. 6: role credentials are temporary and never stored in code, so a leak expires quickly. 7: private subnets plus VPC endpoints (gateway for S3, interface for Bedrock and others), with bucket policies that only accept requests through the endpoint. 8: for anything that can’t be interrupted, like the only database server or a live customer API, because AWS can take Spot capacity back with two minutes’ warning.</aside>
+</section>

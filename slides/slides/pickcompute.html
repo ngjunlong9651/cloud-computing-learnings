@@ -1,0 +1,16 @@
+<section id="pickcompute">
+<div class="head">
+<p class="eyebrow">04 · Compute</p>
+<h2>How to pick: start with the most managed option that fits the job</h2>
+</div>
+<table style="font-size:27px">
+<tr><th style="width:44%">If the workload is...</th><th style="width:20%">Pick</th><th>Because</th></tr>
+<tr><td>Short and spiky (a file upload)</td><td>Lambda</td><td>Scales from zero, pay per run</td></tr>
+<tr><td>A web app or API running all day</td><td>ECS on Fargate</td><td>Steady load, nothing to patch</td></tr>
+<tr><td>Team already runs Kubernetes</td><td>EKS</td><td>Reuse their skills and tools</td></tr>
+<tr><td>Needs GPUs or full control</td><td>EC2</td><td>Choose any machine type</td></tr>
+<tr><td>Jobs longer than 15 minutes</td><td>Fargate or EC2</td><td>Past Lambda’s time limit</td></tr>
+</table>
+<p class="callout">Say it: “Lambda for the upload trigger, Fargate for the API: no servers to patch.”</p>
+<aside>Scaling: an Auto Scaling group adds or removes EC2 servers based on load (for example, keep CPU near 60%). Fargate and Lambda scale for you. This connects to stateless services from the system design notes: auto scaling only works if any server can handle any request, so keep sessions and files out of the server, in ElastiCache, DynamoDB or S3.</aside>
+</section>

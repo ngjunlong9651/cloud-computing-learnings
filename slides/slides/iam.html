@@ -1,0 +1,16 @@
+<section id="iam">
+<div class="head">
+<p class="eyebrow">03 · Identity (IAM)</p>
+<h2>IAM decides who can do what to which resource</h2>
+</div>
+<div class="cols four">
+<div class="card" style="--i:0"><h3>Root user</h3><p class="txt">The account owner. All-powerful: lock it with MFA and never use it day to day.</p></div>
+<div class="card" style="--i:1"><h3>User / group</h3><p class="txt">A person with a long-term login. Groups give a team the same permissions.</p></div>
+<div class="card" style="--i:2"><h3>Role</h3><p class="txt">A set of permissions anyone or anything trusted can borrow for a short time.</p></div>
+<div class="card blue" style="--i:3"><h3>Policy</h3><p class="txt">A JSON document listing allowed or denied actions on resources.</p></div>
+</div>
+<p class="mono" style="font-size:24px">{ "Effect": "Allow", "Action": "s3:GetObject", "Resource": "arn:aws:s3:::bank-docs/*" }</p>
+<p class="like"><b>Like a school:</b> users are student cards, groups are classes, policies list which rooms a card opens, and a role is a visitor pass that expires at the end of the day.</p>
+<p class="callout">Say it: “Everything is denied by default; I grant only the specific actions each component needs.”</p>
+<aside>Read the policy example out loud: allow, the action of reading objects from S3, but only in the bank-docs bucket. An explicit deny anywhere always wins over an allow.</aside>
+</section>

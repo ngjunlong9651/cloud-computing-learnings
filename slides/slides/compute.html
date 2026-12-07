@@ -1,0 +1,14 @@
+<section id="compute" class="dark">
+<div class="head">
+<p class="eyebrow">04 · Compute</p>
+<h2>Four ways to run code, from “you manage everything” to “just upload a function”</h2>
+</div>
+<div class="cols four">
+<div class="card" style="--i:0"><h3>EC2</h3><p class="txt">A virtual machine. Full control; you patch and scale it.</p><p class="txt">Like renting a whole flat.</p></div>
+<div class="card" style="--i:1"><h3>ECS + Fargate</h3><p class="txt">Run containers; Fargate means no servers to manage.</p><p class="txt">Like a serviced apartment.</p></div>
+<div class="card" style="--i:2"><h3>EKS</h3><p class="txt">Managed Kubernetes for teams already using it.</p><p class="txt">Like running your own hotel chain.</p></div>
+<div class="card" style="--i:3"><h3>Lambda</h3><p class="txt">Upload a function; it runs when an event arrives. Pay per run.</p><p class="txt">Like a Grab ride: only when needed.</p></div>
+</div>
+<p class="like"><b>Container</b> = your app packed with everything it needs, so it runs the same anywhere. <b>Serverless</b> = servers still exist, but AWS runs them, not you.</p>
+<aside>Lambda limits worth knowing: up to 15 minutes per run and up to 10 GB of memory; the first call after idle can be slower (a cold start). Long jobs, GPUs or steady heavy traffic point to containers or EC2.</aside>
+</section>

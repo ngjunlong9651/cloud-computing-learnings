@@ -1,0 +1,14 @@
+<section id="vpc" class="dark">
+<div class="head">
+<p class="eyebrow">02 · Networking</p>
+<h2>A VPC is your own private, fenced-off network inside AWS</h2>
+</div>
+<p class="like"><b>Like a gated condo estate:</b> a fence around it, a main gate, blocks inside with different access, and guards. Nothing gets in unless you build a way in.</p>
+<div class="cols">
+<div class="card" style="--i:0"><h3>VPC</h3><p class="txt">Virtual Private Cloud: the estate. You choose its address range and it lives in one Region.</p></div>
+<div class="card" style="--i:1"><h3>Subnet</h3><p class="txt">A block in the estate, sitting in one AZ. Public or private (next slide).</p></div>
+<div class="card" style="--i:2"><h3>Route table</h3><p class="txt">The signposts: which roads traffic from a subnet may take.</p></div>
+</div>
+<p class="callout">Say it: “Everything runs inside the customer’s VPC, so nothing is reachable from the internet unless we deliberately open a path.”</p>
+<aside>Every account gets a default VPC, but real projects build their own with a planned address range, usually spread over two or three AZs with a public and a private subnet in each.</aside>
+</section>

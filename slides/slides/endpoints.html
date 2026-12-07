@@ -1,0 +1,14 @@
+<section id="endpoints" class="dark">
+<div class="head">
+<p class="eyebrow">02 · Networking · banks love this</p>
+<h2>VPC endpoints reach AWS services without ever touching the internet</h2>
+</div>
+<p class="like"><b>Like a private underground tunnel</b> from your condo straight into the mall, instead of walking along the public road.</p>
+<div class="cols">
+<div class="card" style="--i:0"><h3>Without an endpoint</h3><p class="txt">A private server calling S3 or Bedrock goes out through the NAT gateway and across the public internet.</p></div>
+<div class="card" style="--i:1"><h3>Gateway endpoint</h3><p class="txt">For S3 and DynamoDB. A route in your route table; free.</p></div>
+<div class="card" style="--i:2"><h3>Interface endpoint (PrivateLink)</h3><p class="txt">A private address inside your subnet for most other services, Bedrock included. Charged per hour and per GB.</p></div>
+</div>
+<p class="callout">Say it: “VPC endpoints for S3 and Bedrock, so bank data never crosses the internet.”</p>
+<aside>This is the single most useful networking answer for regulated customers. Add: endpoint policies can restrict which buckets or actions are allowed through the tunnel, and an S3 bucket policy can deny any request that doesn’t come through the endpoint.</aside>
+</section>

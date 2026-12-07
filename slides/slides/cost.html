@@ -1,0 +1,17 @@
+<section id="cost">
+<div class="head">
+<p class="eyebrow">08 · Cost</p>
+<h2>Pay less by committing, by sharing spare capacity, or by switching things off</h2>
+</div>
+<div class="cols">
+<div class="card" style="--i:0"><h3>On-Demand</h3><p class="txt">Pay by the second, no commitment. Most expensive per hour.</p><p class="txt">Like taking a taxi.</p></div>
+<div class="card" style="--i:1"><h3>Savings Plans</h3><p class="txt">Commit to a steady spend for 1 or 3 years for a big discount.</p><p class="txt">Like a monthly MRT pass.</p></div>
+<div class="card blue" style="--i:2"><h3>Spot</h3><p class="txt">Spare capacity at up to about 90% off, but AWS can take it back with two minutes’ warning.</p><p class="txt">Like a cheap standby flight ticket.</p></div>
+</div>
+<div class="cols two">
+<div class="card" style="--i:3"><h3>Cheap habits</h3><p class="txt">Right-size servers, turn off dev at night, S3 lifecycle rules, cache repeated LLM answers.</p></div>
+<div class="card" style="--i:4"><h3>Watch out for</h3><p class="txt">Data leaving AWS costs money (data coming in is free), plus NAT gateway and per-token LLM charges.</p></div>
+</div>
+<p class="callout">Say it: “Steady load on Savings Plans, batch jobs on Spot, and budget alerts.”</p>
+<aside>Spot is fine for work that can restart: batch processing, training with checkpoints. Never for the only copy of a database. AWS Budgets and Cost Explorer show and alert on spend.</aside>
+</section>

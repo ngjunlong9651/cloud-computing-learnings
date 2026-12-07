@@ -1,0 +1,15 @@
+<section id="firewalls">
+<div class="head">
+<p class="eyebrow">02 · Networking</p>
+<h2>Two firewalls: security groups guard each server, network ACLs guard each subnet</h2>
+</div>
+<table style="font-size:27px">
+<tr><th style="width:20%"></th><th style="width:40%">Security group</th><th>Network ACL</th></tr>
+<tr><td>Guards</td><td>One server or resource</td><td>A whole subnet</td></tr>
+<tr><td>Rules</td><td>Allow only</td><td>Allow and deny, in number order</td></tr>
+<tr><td>Memory</td><td>Stateful: replies allowed back</td><td>Stateless: allow both ways</td></tr>
+<tr><td>Like</td><td>Your flat’s door lock</td><td>The guard at the block entrance</td></tr>
+</table>
+<p class="callout">Say it: “The database only accepts traffic from the app’s security group.”</p>
+<aside>Stateful means: if a request was allowed in, its reply is automatically allowed out. Stateless means each direction is checked separately. Neat trick: a security group rule can point at another security group (“allow traffic only from the load balancer’s group”) instead of IP addresses, so servers can come and go and the rule still holds. In practice teams rely on security groups and use network ACLs only to block known bad addresses.</aside>
+</section>

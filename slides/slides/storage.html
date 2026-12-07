@@ -1,0 +1,13 @@
+<section id="storage">
+<div class="head">
+<p class="eyebrow">05 · Data · storage</p>
+<h2>Three kinds of storage: a warehouse, a hard drive and a shared folder</h2>
+</div>
+<div class="cols">
+<div class="card" style="--i:0"><h3>S3 · object storage</h3><p class="txt">Store any file as an “object” in a bucket, reached by its name. Practically unlimited and designed for 99.999999999% durability.</p><p class="txt">Like a giant self-storage warehouse with labelled boxes.</p></div>
+<div class="card" style="--i:1"><h3>EBS · block storage</h3><p class="txt">A virtual disk attached to one EC2 server, in one AZ.</p><p class="txt">Like your laptop’s hard drive.</p></div>
+<div class="card blue" style="--i:2"><h3>EFS · file storage</h3><p class="txt">A shared folder many servers can use at once, across AZs.</p><p class="txt">Like a shared Google Drive folder.</p></div>
+</div>
+<p class="callout">Say it: “Documents land in S3, encrypted, versioned, with public access blocked.”</p>
+<aside>Cheaper tiers in S3: Standard for files used often, Infrequent Access for rarely read ones, Glacier for archives; lifecycle rules move old files down automatically. For RAG and GenAI work, S3 is almost always the source of documents. Mention Block Public Access (on by default for new buckets), versioning to recover from mistakes, and lifecycle rules to control cost.</aside>
+</section>

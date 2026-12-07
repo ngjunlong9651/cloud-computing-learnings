@@ -1,0 +1,17 @@
+<section id="databases">
+<div class="head">
+<p class="eyebrow">05 · Data · databases</p>
+<h2>Pick the database by how you’ll ask for the data</h2>
+</div>
+<table style="font-size:27px">
+<tr><th style="width:22%">Service</th><th style="width:28%">What it is</th><th style="width:26%">Pick it for</th><th>Like</th></tr>
+<tr><td>RDS / Aurora</td><td>Managed SQL</td><td>Joins, transactions</td><td>A strict filing cabinet</td></tr>
+<tr><td>DynamoDB</td><td>Key-value NoSQL</td><td>Fast key lookups</td><td>A wall of lockers</td></tr>
+<tr><td>ElastiCache</td><td>In-memory cache</td><td>Caching, sessions</td><td>Sticky notes</td></tr>
+<tr><td>OpenSearch</td><td>Search + vectors</td><td>Text search, RAG</td><td>The library index</td></tr>
+<tr><td>Redshift</td><td>Data warehouse</td><td>Big analytics</td><td>The report archive</td></tr>
+</table>
+<p class="like"><b>Availability:</b> Multi-AZ keeps a standby copy in another AZ; read replicas spread reads.</p>
+<p class="callout">Say it: “Customer records in Aurora for transactions; chat sessions in DynamoDB.”</p>
+<aside>This is the SQL-vs-NoSQL and CAP discussion from system design, with AWS names. RDS runs Postgres or MySQL for you. DynamoDB reads are eventually consistent by default, with strongly consistent reads as an option. Aurora keeps six copies of the data across three AZs.</aside>
+</section>

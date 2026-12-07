@@ -1,0 +1,14 @@
+<section id="regions">
+<div class="head">
+<p class="eyebrow">01 · Basics</p>
+<h2>Regions are cities, Availability Zones are separate buildings in each city</h2>
+</div>
+<div class="cols">
+<div class="card" style="--i:0"><h3>Region</h3><p class="txt">A geographic area, like Singapore. Your data stays in the Region you pick.</p></div>
+<div class="card" style="--i:1"><h3>Availability Zone (AZ)</h3><p class="txt">Data centres with their own power, kilometres apart. Most Regions have 3 or more.</p></div>
+<div class="card blue" style="--i:2"><h3>Edge location</h3><p class="txt">Small sites near users that cache content (CloudFront).</p></div>
+</div>
+<p class="like"><b>Why it matters:</b> copies in two or three AZs survive one building failing, and the Region you pick decides where the data legally lives.</p>
+<p class="callout">Say it: “I’ll run across at least two AZs in the Singapore Region.”</p>
+<aside>Singapore is the Region code ap-southeast-1. Multi-AZ is the default answer for availability. Multi-Region is for disaster recovery or global users and costs much more in money and complexity, so only suggest it when the customer needs it. A Singapore bank may have data-residency rules that require Singapore.</aside>
+</section>

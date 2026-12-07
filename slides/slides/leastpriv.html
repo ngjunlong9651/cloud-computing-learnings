@@ -1,0 +1,17 @@
+<section id="leastpriv">
+<div class="head">
+<p class="eyebrow">03 · Identity (IAM)</p>
+<h2>Least privilege: give each part only the keys it needs, nothing more</h2>
+</div>
+<div class="cols">
+<div class="card" style="--i:0"><h3>Narrow actions</h3><p class="txt">“Read objects” not “everything on S3”. Never <span style="font-family:'JetBrains Mono'">*</span> in production.</p></div>
+<div class="card" style="--i:1"><h3>Narrow resources</h3><p class="txt">One bucket, one table, one model, not the whole account.</p></div>
+<div class="card" style="--i:2"><h3>Conditions</h3><p class="txt">Only from our VPC endpoint, only with MFA, only during the project.</p></div>
+</div>
+<div class="cols two">
+<div class="card blue" style="--i:3"><h3>Separate accounts</h3><p class="txt">Dev, test and production in different AWS accounts, so a mistake in dev can’t touch real data.</p></div>
+<div class="card blue" style="--i:4"><h3>Check and tighten</h3><p class="txt">IAM Access Analyzer finds unused permissions and resources shared outside the account.</p></div>
+</div>
+<p class="callout">Say it: “If this component were hacked, what could the attacker do? Least privilege keeps that answer small.”</p>
+<aside>The “blast radius” idea: design so that any one stolen credential or bug can only damage a small area. Interviewers like hearing “blast radius” and “separate accounts per environment”.</aside>
+</section>

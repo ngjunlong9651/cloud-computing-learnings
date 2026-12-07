@@ -1,0 +1,16 @@
+<section id="reliability">
+<div class="head">
+<p class="eyebrow">08 · Reliability</p>
+<h2>Plan for failure: how much data can you lose, and how fast must you be back?</h2>
+</div>
+<p class="like"><b>RPO</b> = how much data you can afford to lose (say, 5 minutes’ worth). <b>RTO</b> = how long you can afford to be down (say, 1 hour).</p>
+<table style="font-size:26px">
+<tr><th style="width:28%">Strategy</th><th style="width:44%">What it means</th><th>Cost · speed</th></tr>
+<tr><td>Backup and restore</td><td>Rebuild from backups in another Region</td><td>Cheapest · hours</td></tr>
+<tr><td>Pilot light</td><td>Data copied, servers switched off until needed</td><td>Low · tens of minutes</td></tr>
+<tr><td>Warm standby</td><td>A small copy always running, scaled up in a disaster</td><td>Medium · minutes</td></tr>
+<tr><td>Multi-site active-active</td><td>Full copies serving users in two Regions</td><td>Highest · near zero</td></tr>
+</table>
+<p class="callout">Say it: “Multi-AZ for everyday failures; the bank’s RTO and RPO pick the disaster plan.”</p>
+<aside>Always ask for RTO and RPO instead of guessing. Most workloads need Multi-AZ plus backups; only critical banking systems justify active-active across Regions.</aside>
+</section>

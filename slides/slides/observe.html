@@ -1,0 +1,14 @@
+<section id="observe">
+<div class="head">
+<p class="eyebrow">07 · Monitoring and audit</p>
+<h2>CloudWatch shows how it’s running; CloudTrail shows who did what</h2>
+</div>
+<div class="cols four">
+<div class="card" style="--i:0"><h3>CloudWatch</h3><p class="txt">Metrics, logs and alarms: CPU, errors, latency. Page someone when a line crosses a threshold.</p><p class="txt">Like a car dashboard.</p></div>
+<div class="card" style="--i:1"><h3>CloudTrail</h3><p class="txt">A record of every API call: who, what, when, from where.</p><p class="txt">Like CCTV plus a visitor log book.</p></div>
+<div class="card" style="--i:2"><h3>AWS Config</h3><p class="txt">Tracks how resources are set up and flags rule breaks, like an unencrypted bucket.</p><p class="txt">Like a building inspector.</p></div>
+<div class="card blue" style="--i:3"><h3>GuardDuty</h3><p class="txt">Spots suspicious activity, like a key used from an odd country.</p><p class="txt">Like a security guard watching the cameras.</p></div>
+</div>
+<p class="callout">Say it: “CloudWatch alarms on errors and latency, CloudTrail goes to a locked S3 bucket for the auditors, and Config checks nobody turns encryption off.”</p>
+<aside>Easy to mix up: CloudWatch is health and performance, CloudTrail is audit. Interviewers often ask “how would you know if someone deleted a table?”: CloudTrail. “How would you know the site is slow?”: CloudWatch.</aside>
+</section>

@@ -1,0 +1,20 @@
+<section id="sayit" class="dark">
+<div class="head">
+<p class="eyebrow">09 · Say it out loud</p>
+<h2>Ten sentences that cover most cloud questions</h2>
+</div>
+<table style="font-size:26px">
+<tr><th style="width:22%">Topic</th><th>Sentence</th></tr>
+<tr><td>Availability</td><td>“At least two AZs, with a load balancer in front.”</td></tr>
+<tr><td>Network</td><td>“Only the load balancer is public; everything else is in private subnets.”</td></tr>
+<tr><td>Private access</td><td>“VPC endpoints, so traffic to S3 and Bedrock never crosses the internet.”</td></tr>
+<tr><td>Identity</td><td>“Roles, not keys, each with only the permissions it needs.”</td></tr>
+<tr><td>Compute</td><td>“The most managed option that fits: Lambda, then Fargate, then EC2.”</td></tr>
+<tr><td>Data</td><td>“SQL for transactions, DynamoDB for key lookups, a cache for hot reads.”</td></tr>
+<tr><td>Decoupling</td><td>“A queue between steps so spikes don’t overwhelm workers.”</td></tr>
+<tr><td>Encryption</td><td>“Encrypted at rest with the customer’s KMS key, TLS in transit.”</td></tr>
+<tr><td>Audit</td><td>“CloudTrail for who did what, CloudWatch for how it’s running.”</td></tr>
+<tr><td>Cost</td><td>“Savings Plans for steady load, Spot for batch, budget alerts.”</td></tr>
+</table>
+<aside>Read these once a day until Friday. In the interview, each one is a starting point: say the sentence, then give the reason and one trade-off.</aside>
+</section>

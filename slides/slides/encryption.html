@@ -1,0 +1,13 @@
+<section id="encryption">
+<div class="head">
+<p class="eyebrow">07 · Security</p>
+<h2>Encrypt data at rest and in transit, and keep secrets out of code</h2>
+</div>
+<div class="cols">
+<div class="card" style="--i:0"><h3>At rest · KMS</h3><p class="txt">Data saved on disk is scrambled. KMS stores the keys, controls who may use them and logs every use.</p><p class="txt">Like a key cabinet with a guard who writes down each time a key is borrowed.</p></div>
+<div class="card" style="--i:1"><h3>In transit · TLS</h3><p class="txt">Data moving over the network is encrypted (the padlock in your browser). Use HTTPS everywhere.</p></div>
+<div class="card blue" style="--i:2"><h3>Secrets Manager</h3><p class="txt">Holds passwords and API keys, hands them to apps at run time, and can change them on a schedule.</p><p class="txt">Like a safe that changes its own combination.</p></div>
+</div>
+<p class="callout">Say it: “Everything is encrypted with the bank’s own KMS key, and every use is logged.”</p>
+<aside>Customer managed keys: the bank creates its own key in KMS and decides who can use it; disable the key and the data becomes unreadable. Regulators ask “who can read the data, and how would we know?”. KMS key policies answer the first part; CloudTrail logs of key use answer the second. For the strictest cases there is CloudHSM, a dedicated hardware key store.</aside>
+</section>

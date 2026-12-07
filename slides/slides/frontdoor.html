@@ -1,0 +1,19 @@
+<section id="frontdoor">
+<div class="head">
+<p class="eyebrow">06 · Connecting services · the front door</p>
+<h2>How a user’s request reaches your code</h2>
+</div>
+<div class="flow">
+<div class="box" style="--i:0"><p class="t">User</p></div><p class="arrow">→</p>
+<div class="box" style="--i:1"><p class="t">Route 53</p><p class="s">DNS: name → address</p></div><p class="arrow">→</p>
+<div class="box" style="--i:2"><p class="t">CloudFront + WAF</p><p class="s">cache, filter attacks</p></div><p class="arrow">→</p>
+<div class="box hot" style="--i:3"><p class="t">ALB or API Gateway</p><p class="s">spread load, check auth</p></div><p class="arrow">→</p>
+<div class="box" style="--i:4"><p class="t">Your code</p></div>
+</div>
+<div class="cols">
+<div class="card" style="--i:5"><h3>Application Load Balancer</h3><p class="txt">Spreads web traffic over healthy servers or containers across AZs.</p></div>
+<div class="card" style="--i:6"><h3>API Gateway</h3><p class="txt">A managed front door for APIs: authentication, rate limits, then calls Lambda or a service.</p></div>
+<div class="card blue" style="--i:7"><h3>WAF</h3><p class="txt">A web firewall that blocks common attacks like SQL injection and floods.</p></div>
+</div>
+<aside>This is the system design “how a request arrives” path with AWS names: DNS, CDN, load balancer, app. API Gateway plus Lambda is the classic serverless API; ALB plus Fargate is the classic container app.</aside>
+</section>

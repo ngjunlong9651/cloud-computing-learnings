@@ -1,0 +1,19 @@
+<section id="subnets">
+<div class="head">
+<p class="eyebrow">02 · Networking</p>
+<h2>Public subnets face the road; private subnets are residents only</h2>
+</div>
+<div class="flow">
+<div class="box" style="--i:0"><p class="t">Internet</p></div><p class="arrow">→</p>
+<div class="box" style="--i:1"><p class="t">Internet gateway</p><p class="s">the main gate</p></div><p class="arrow">→</p>
+<div class="box" style="--i:2"><p class="t">Public subnet</p><p class="s">load balancer, NAT</p></div><p class="arrow">→</p>
+<div class="box hot" style="--i:3"><p class="t">Private subnet</p><p class="s">app servers, database</p></div>
+</div>
+<div class="cols">
+<div class="card" style="--i:4"><h3>Public subnet</h3><p class="txt">Has a route to the internet gateway. Only put things here that must be reached from outside, like the load balancer.</p></div>
+<div class="card" style="--i:5"><h3>Private subnet</h3><p class="txt">No direct route in from the internet. Apps and databases live here.</p></div>
+<div class="card blue" style="--i:6"><h3>NAT gateway</h3><p class="txt">A one-way exit: private servers can go out (to download updates) but nobody outside can start a connection in.</p></div>
+</div>
+<p class="callout">Say it: “Only the load balancer is public. The app and database sit in private subnets and reach out through a NAT gateway if they must.”</p>
+<aside>Like a condo: the lobby faces the road (public), the residents’ floors need a card (private), and the NAT gateway is the mail-out slot: you can post letters out, but strangers can’t walk in through it.</aside>
+</section>

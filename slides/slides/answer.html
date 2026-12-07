@@ -1,0 +1,16 @@
+<section id="answer">
+<div class="head">
+<p class="eyebrow">09 · How to answer a cloud question</p>
+<h2>Five steps for any “how would you build this on AWS?” question</h2>
+</div>
+<div class="steps" style="grid-template-columns:1fr 1fr 1fr 1fr 1fr">
+<div class="step" style="--i:0"><p class="num">1 · Clarify</p><p class="txt">Users, traffic, data, and rules like audit.</p></div>
+<div class="step" style="--i:1"><p class="num">2 · Draw it</p><p class="txt">Front door, compute, data, connections. Simple first.</p></div>
+<div class="step" style="--i:2"><p class="num">3 · Secure it</p><p class="txt">Private subnets, roles, encryption, endpoints, logs.</p></div>
+<div class="step" style="--i:3"><p class="num">4 · Harden it</p><p class="txt">Multi-AZ, scaling, alarms, backups, RTO and RPO.</p></div>
+<div class="step" style="--i:4"><p class="num">5 · Cost it</p><p class="txt">Pricing model, biggest cost, what you’d cut first.</p></div>
+</div>
+<p class="like"><b>Always say why:</b> “I chose Fargate over EC2 because nobody has to patch servers, which matters for a small customer team.” The reason scores more than the service name.</p>
+<p class="callout">FDE twist: end with the customer’s outcome and a number, like “documents answered in seconds instead of a day”.</p>
+<aside>This mirrors the system design four-step frame, with security pulled out as its own step because regulated customers care about it most. If you get stuck on a service name, describe what it must do; interviewers prefer correct reasoning with a fuzzy name over the right name with no reasoning.</aside>
+</section>
